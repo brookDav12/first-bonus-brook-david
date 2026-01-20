@@ -21,7 +21,7 @@ void getPrimes(const int begin, const int end, std::vector<int>& primes)
 	{
 		for (int j = 2; j < i; j++)
 		{
-			if (j % i == 0)
+			if (i % j == 0)
 			{
 				prime = false;
 			}
