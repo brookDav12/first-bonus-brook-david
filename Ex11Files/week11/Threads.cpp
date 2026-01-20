@@ -31,6 +31,7 @@ void getPrimes(const int begin, const int end, std::vector<int>& primes)
 			primes.resize(primes.size() + 1);
 			primes[primes.size() - 1] = i;
 		}
+		prime = true;
 	}
 }
 
