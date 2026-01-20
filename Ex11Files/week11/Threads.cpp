@@ -87,7 +87,7 @@ void callWritePrimesMultipleThreads(int begin, const int end, const std::string 
 		}
 		else
 		{
-			std::thread t1(writePrimesToFile, begin, begin + add, file);
+			std::thread t1(writePrimesToFile, begin, begin + add, std::ref(file));
 			t1.join();
 		}
 		begin += add;
