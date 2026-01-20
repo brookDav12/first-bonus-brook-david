@@ -7,9 +7,9 @@
 void I_Love_Threads();
 void call_I_Love_Threads();
 
-void printVector(std::vector<int> primes);
+void printVector(const std::vector<int> primes);
 
-void getPrimes(int begin, int end, std::vector<int>& primes);
+void getPrimes(const int begin, const int end, std::vector<int>& primes);
 std::vector<int> callGetPrimes(int begin, int end);
 
 
