@@ -1,9 +1,10 @@
 #include "threads.h"
-
+#include "Bonus.h"
 
 
 int main()
 {
+	full();
 	call_I_Love_Threads();
 
 	std::vector<int> primes1;
